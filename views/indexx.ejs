@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            background-image: url("../images/universtock-dtE_pR9gdnU-unsplash.jpg");
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="h-full w-full p-10 text-white">
+        <div class="mb-4">
+            <a class="ml-4 text-2xl p-2 text-white" href="/read">READ DATA</a>
+        </div>
+
+        <h1 class="text-3xl font-bold mb-4 ml-4 [text-shadow:2px_2px_2px_teal]">SUBMIT HERE</h1>
+        <form class="flex gap-4" action="/create" method="post">
+            <input class="border-3 border-zinc-500 outline-none text-3xl px-4 py-2 rounded-md ml-4 " type="text"
+                placeholder="Enter Your Name" name="name">
+            <input class="border-3 border-zinc-500 outline-none text-2xl px-4 py-2 rounded-md ml-4" type="text"
+                placeholder="Enter Your Email" name="email">
+            <input type="url" placeholder="Enter Your Image url"
+                class="border-3 border-zinc-500 outline-none text-2xl px-4 py-2 rounded-md ml-4" name="image">
+            <button
+                class="border-4 border-zinc-500 text-blue-600 px-4 py-2 rounded-md ml-4 text-3xl font-bold hover:border-blue-500"
+                type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>

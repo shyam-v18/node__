@@ -1,0 +1,14 @@
+html,
+body {
+    height: 100%;
+    width: 100%;
+    /* background-image: url("../images/valeriia-miller--HwX8NR1UtI-unsplash.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+}
+
+* {
+    box-sizing: border-box;
+}
